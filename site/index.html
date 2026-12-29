@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- __WHATSAPP__ is filled in at deploy time from the WHATSAPP repository secret. -->
+<title>Apartamento en arriendo en Itagüí · Asaí Etapa 2</title>
+<meta name="description" content="Apartamento nuevo de 68,4 m² en arriendo en Suramérica, Itagüí: 3 habitaciones, 2 baños, balcón con vista, vestier, cuarto útil y parqueadero privado.">
+<meta name="theme-color" content="#2b2b2e">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andresmello.github.io/asai-itagui/">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Apartamento en arriendo en Itagüí · Asaí Etapa 2">
+<meta property="og:description" content="Apartamento nuevo de 68,4 m²: 3 habitaciones, 2 baños, balcón con vista y parqueadero privado.">
+<meta property="og:image" content="https://andresmello.github.io/asai-itagui/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23a8421f' d='M0 2h9v5H0zM10 2h6v5h-6zM0 9h5v5H0zM6 9h10v5H6z'/></svg>">
+<style>
+:root {
+  --wall: #fafaf9;
+  --tile: #e7e3de;
+  --charcoal: #2b2b2e;
+  --ink: #2b2b2e;
+  --muted: #5e5a56;
+  --brick: #a8421f;
+  --oak: #d9c3a5;
+  --whatsapp: #0c6b3d;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 3.4rem; -webkit-text-size-adjust: 100%; }
+html:has(dialog[open]) { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  background: var(--wall);
+  color: var(--ink);
+  font: 1.0625rem/1.6 "Avenir Next", "Segoe UI Variable Text", Roboto, system-ui, sans-serif;
+}
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--brick); outline-offset: 3px; }
+h1, h2 { line-height: 1.08; letter-spacing: -0.025em; font-weight: 700; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
+p { max-width: 34em; text-wrap: pretty; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3.25rem; padding: .75rem 1.5rem;
+  background: var(--whatsapp); color: #fff;
+  font-weight: 600; text-decoration: none; border-radius: 3px;
+}
+@media (hover: hover) { .button:hover { background: #095230; } }
+
+/* Cover */
+.cover { display: grid; min-height: 100svh; grid-template-rows: 1fr auto; background: var(--charcoal); color: #fff; }
+.cover picture { position: relative; min-height: 34svh; }
+.cover img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+.cover-panel { position: relative; padding: 1.75rem var(--gutter) 2rem; }
+.cover h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin: .6rem 0 1.25rem; }
+.cover-facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 1rem; padding: 0; margin-bottom: 1.5rem; list-style: none; }
+.cover-facts strong { display: block; font-size: 1.6rem; line-height: 1.15; }
+.cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.cover-actions a:not(.button) { padding: .75rem 0; text-underline-offset: .3em; }
+.cover :focus-visible, .closing :focus-visible { outline-color: #fff; }
+
+/* Tour bar: a single course of bricks */
+.tour { position: sticky; top: 0; z-index: 2; background: var(--tile); overflow-x: auto; scrollbar-width: none; }
+.tour::-webkit-scrollbar { display: none; }
+.tour ol { display: flex; gap: 3px; padding: 3px; list-style: none; width: max-content; min-width: 100%; }
+.tour li { flex: 1 0 auto; }
+.tour a {
+  display: flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0 .95rem;
+  background: var(--wall); font-size: .95rem; font-weight: 500; text-decoration: none; white-space: nowrap;
+}
+@media (hover: hover) { .tour a:not([aria-current]):hover { background: var(--oak); } }
+.tour a[aria-current] { background: var(--brick); color: #fff; }
+.tour a:focus-visible { outline-offset: -4px; }
+
+/* Stops */
+.stop { padding: clamp(3rem, 8vw, 6.5rem) var(--gutter); }
+.stop:nth-of-type(even) { background: var(--tile); }
+.stop-text h2 { margin-bottom: .75rem; }
+.number { display: inline-block; margin-bottom: 1rem; padding: .1rem .9rem; background: var(--brick); color: #fff; font-weight: 600; }
+.photos { display: grid; gap: .6rem; margin-top: 1.75rem; }
+.photos a { display: block; overflow: hidden; cursor: zoom-in; }
+.photos img { transition: opacity .2s; }
+@media (hover: hover) { .photos a:hover img { opacity: .9; } }
+.pair { grid-template-columns: 1fr 1fr; }
+.pair .wide { grid-column: 1 / -1; }
+.crop img { aspect-ratio: 4 / 5; object-fit: cover; }
+
+/* The balcony is the pause of the tour: edge to edge */
+.stop.view { padding: 0; background: var(--charcoal); color: #fff; }
+.view .stop-text { padding: 2.25rem var(--gutter) 3rem; }
+.view .photos { margin: 0; }
+.view img { max-height: 88svh; object-fit: cover; }
+
+.plan { margin-top: 1.75rem; }
+.plan svg { display: block; width: 100%; height: auto; }
+.walls { fill: var(--charcoal); }
+.wood { fill: var(--oak); }
+.tilefloor { fill: var(--tile); }
+.outdoor { fill: #bcd3df; }
+.counter { fill: #8d8781; }
+.window { stroke: #bcd3df; stroke-width: 7; }
+.badge { fill: var(--brick); }
+.plan text { fill: #fff; font-size: 50px; font-weight: 600; text-anchor: middle; }
+.plan .entry { fill: var(--ink); font-size: 44px; }
+@media (hover: hover) { .plan svg a:hover path { filter: brightness(.93); } }
+.legend { padding: 0; margin-top: 1rem; list-style: none; }
+.legend a { display: flex; align-items: center; gap: .75rem; min-height: 3rem; border-bottom: 1px solid #b9b2aa; text-decoration: none; }
+.legend .number { margin: 0; padding: 0; width: 1.9rem; text-align: center; }
+.size { margin-left: auto; color: var(--muted); white-space: nowrap; }
+.note { margin-top: 1rem; font-size: .95rem; color: var(--muted); }
+
+.list { padding: 0; list-style: none; margin-top: 1.75rem; }
+.list li { padding: 1rem 0; border-top: 1px solid #b9b2aa; }
+.list strong { display: block; font-size: 1.2rem; }
+dl { margin-top: 1.75rem; }
+dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; padding: 1rem 0; border-top: 1px solid #b9b2aa; }
+dt { color: var(--muted); }
+dd { margin: 0; font-weight: 600; }
+
+/* Sticky inside <main>, so it never doubles the cover and closing buttons */
+.floating { position: sticky; bottom: 1rem; z-index: 1; display: flex; justify-content: flex-end; padding: 0 1rem; margin-top: -3.25rem; pointer-events: none; }
+.floating .button { pointer-events: auto; box-shadow: 0 4px 18px rgb(0 0 0 / .3); }
+
+.closing { background: var(--charcoal); color: #fff; padding: clamp(4rem, 10vw, 8rem) var(--gutter); }
+.closing p { margin: 1rem 0 2rem; }
+
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 0; border: 0; background: rgb(20 20 22 / .96); }
+dialog img { width: 100%; height: 100%; object-fit: contain; cursor: zoom-out; }
+dialog button { position: absolute; top: .75rem; right: .75rem; min-height: 2.75rem; padding: 0 1.1rem; border: 0; border-radius: 3px; background: #fff; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+
+/* Phones: the WhatsApp button spans the width, within thumb reach */
+@media (max-width: 40rem) {
+  .floating .button { width: 100%; }
+  #condiciones { padding-bottom: 6rem; }
+}
+/* Phones held sideways: photo and text share the short screen */
+@media (max-width: 59.99rem) and (max-height: 30rem) and (orientation: landscape) {
+  .cover { grid-template: 1fr / 1fr 1fr; }
+  .cover-panel { align-self: center; padding-inline: 1.75rem; }
+  .cover h1 { font-size: 2.1rem; }
+}
+@media (min-width: 45rem) {
+  .stop:not(.view) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .stop:not(.view) .stop-text { position: sticky; top: 6.5rem; }
+  .photos, .list, .plan, dl { margin-top: 0; }
+  .crop { width: 60%; }
+  .view .stop-text { display: grid; grid-template-columns: 5fr 8fr; gap: clamp(2rem, 5vw, 5rem); }
+}
+@media (min-width: 60rem) {
+  .legend { columns: 2; column-gap: 2.5rem; }
+  .legend li { break-inside: avoid; }
+  .cover { grid-template: 1fr / 1fr; }
+  .cover > * { grid-area: 1 / 1; }
+  .cover img { object-position: 50% 60%; }
+  .cover-panel { place-self: end start; width: calc(27rem + var(--gutter)); padding: 2.25rem 2.5rem 2.5rem var(--gutter); background: var(--charcoal); }
+}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <picture>
+    <source media="(max-width: 40rem) and (orientation: portrait)" srcset="img/portada-celular.jpg" width="1200" height="1200">
+    <img src="img/portada.jpg" width="2400" height="1350" fetchpriority="high" alt="Vista desde el balcón: el valle, los edificios y las montañas bajo un cielo despejado">
+  </picture>
+  <div class="cover-panel">
+    <p>Apartamento nuevo en arriendo<br>Asaí Etapa 2, Itagüí · 68,4 m²</p>
+    <h1>Despierta con esta vista</h1>
+    <ul class="cover-facts">
+      <li><strong>3</strong> habitaciones</li>
+      <li><strong>2</strong> baños</li>
+      <li><strong>1</strong> parqueadero</li>
+    </ul>
+    <div class="cover-actions">
+      <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1l%20es%20el%20canon%20y%20cu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+      <a href="#plano">Hacer el recorrido</a>
+    </div>
+  </div>
+</header>
+
+<nav class="tour" aria-label="Recorrido por el apartamento">
+  <ol>
+    <li><a href="#plano">Plano</a></li>
+    <li><a href="#sala">1 · Sala</a></li>
+    <li><a href="#cocina">2 · Cocina</a></li>
+    <li><a href="#ropas">3 · Ropas</a></li>
+    <li><a href="#balcon">4 · Balcón</a></li>
+    <li><a href="#habitacion-2">5 · Habitación 2</a></li>
+    <li><a href="#habitacion-3">6 · Habitación 3</a></li>
+    <li><a href="#bano">7 · Baño social</a></li>
+    <li><a href="#principal">8 · Principal</a></li>
+    <li><a href="#vestier">9 · Vestier</a></li>
+    <li><a href="#unidad">10 · La unidad</a></li>
+    <li><a href="#condiciones">11 · Condiciones</a></li>
+  </ol>
+</nav>
+
+<main>
+  <section class="stop" id="plano">
+    <div class="stop-text">
+      <h2>Así está distribuido</h2>
+      <p>Toca un espacio para ir directo a él, o sigue bajando y te lo muestro en orden.</p>
+    </div>
+    <div class="plan">
+      <!-- The list below carries the same links and sizes as text -->
+      <svg viewBox="112 40 1284 836" aria-hidden="true">
+        <path class="walls" d="M115 62H1392V817H534V697H256V525H115Z"/>
+        <g>
+          <a href="#sala" tabindex="-1"><path class="tilefloor" d="M582 416H985V198H1377V516H582Z"/><rect class="badge" x="1142" y="316" width="76" height="68"/><text x="1180" y="367">1</text></a>
+          <a href="#cocina" tabindex="-1"><path class="tilefloor" d="M901 516H1251V802H901Z"/><rect class="badge" x="1042" y="656" width="76" height="68"/><text x="1080" y="707">2</text></a>
+          <a href="#ropas" tabindex="-1"><path class="tilefloor" d="M1251 612H1265V532H1377V682H1336V802H1265V712H1251Z"/><rect class="badge" x="1274" y="578" width="76" height="68"/><text x="1312" y="629">3</text></a>
+          <a href="#balcon" tabindex="-1"><path class="outdoor" d="M985 78H1313V186H985Z"/><rect class="badge" x="1111" y="98" width="76" height="68"/><text x="1149" y="149">4</text></a>
+          <a href="#habitacion-2" tabindex="-1"><path class="wood" d="M711 78H972V402H800V416H713V402H711Z"/><rect class="badge" x="804" y="206" width="76" height="68"/><text x="842" y="257">5</text></a>
+          <a href="#habitacion-3" tabindex="-1"><path class="wood" d="M434 78H696V402H694V416H608V402H434Z"/><rect class="badge" x="527" y="206" width="76" height="68"/><text x="565" y="257">6</text></a>
+          <a href="#bano" tabindex="-1"><path class="tilefloor" d="M741 532H805V516H883V802H777V682H741Z"/><rect class="badge" x="784" y="576" width="76" height="68"/><text x="822" y="627">7</text></a>
+          <a href="#principal" tabindex="-1"><path class="wood" d="M129 78H298V118H421V416H582V515H289V493H129Z"/><rect class="badge" x="237" y="256" width="76" height="68"/><text x="275" y="307">8</text></a>
+          <a href="#vestier" tabindex="-1"><path class="wood" d="M289 527H480V513H571V680H289Z"/><rect class="badge" x="382" y="571" width="76" height="68"/><text x="420" y="622">9</text></a>
+          <a href="#vestier" tabindex="-1"><path class="tilefloor" d="M571 535H585V532H727V802H591V682H585V612H571Z"/><rect class="badge" x="618" y="576" width="76" height="68"/><text x="656" y="627">9</text></a>
+        </g>
+        <path class="counter" d="M1002 518H1237V598H1002ZM1100 735H1251V802H1100Z"/>
+        <path class="window" d="M162 70H298M458 70H593M805 70H940M985 70H1313M985 192H1313M1384 545V680"/>
+        <path class="tilefloor" d="M903 800H1000V818H903Z"/>
+        <text class="entry" x="951" y="866">Entrada</text>
+      </svg>
+      <ol class="legend">
+        <li><a href="#sala"><span class="number">1</span> Sala-comedor <span class="size">3,44 × 2,82 m</span></a></li>
+        <li><a href="#cocina"><span class="number">2</span> Cocina <span class="size">2,09 × 2,48 m</span></a></li>
+        <li><a href="#ropas"><span class="number">3</span> Zona de ropas <span class="size">0,60 × 2,38 m</span></a></li>
+        <li><a href="#balcon"><span class="number">4</span> Balcón <span class="size">2,89 × 0,98 m</span></a></li>
+        <li><a href="#habitacion-2"><span class="number">5</span> Habitación 2 <span class="size">2,30 × 2,25 m</span></a></li>
+        <li><a href="#habitacion-3"><span class="number">6</span> Habitación 3 <span class="size">2,30 × 2,25 m</span></a></li>
+        <li><a href="#bano"><span class="number">7</span> Baño social <span class="size">1,25 × 2,36 m</span></a></li>
+        <li><a href="#principal"><span class="number">8</span> Habitación principal <span class="size">2,58 × 3,30 m</span></a></li>
+        <li><a href="#vestier"><span class="number">9</span> Vestier <span class="size">2,48 × 1,23 m</span></a></li>
+        <li><a href="#vestier"><span class="number">9</span> Baño privado <span class="size">1,25 × 2,36 m</span></a></li>
+      </ol>
+      <p class="note">Medidas aproximadas, tomadas del plano de la constructora.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="sala">
+    <div class="stop-text">
+      <span class="number">1</span>
+      <h2>Pasa, esta es la sala</h2>
+      <p>Al entrar encuentras la sala-comedor y la cocina en un mismo espacio abierto. Al fondo, la puerta corrediza da al balcón y deja entrar la luz.</p>
+    </div>
+    <div class="photos">
+      <a href="img/sala.jpg"><img src="img/sala.jpg" width="1600" height="900" loading="lazy" alt="Sala-comedor de paredes blancas abierta hacia la cocina con isla"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="cocina">
+    <div class="stop-text">
+      <span class="number">2</span>
+      <h2>Cocina con isla</h2>
+      <p>La isla queda de frente a la sala, así que cocinas sin perderte la conversación. Tiene cubierta a gas de cuatro puestos, horno, cajones, un mesón amplio y espacio para la nevera junto al lavaplatos.</p>
+    </div>
+    <div class="photos">
+      <a href="img/cocina-horno.jpg"><img src="img/cocina-horno.jpg" width="1600" height="1142" loading="lazy" alt="Isla de la cocina con cubierta a gas, horno y cajones; al fondo, el balcón"></a>
+      <a href="img/cocina-isla.jpg"><img src="img/cocina-isla.jpg" width="900" height="1600" loading="lazy" style="aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 90%" alt="Isla con mesón blanco, lavaplatos y muebles altos en tono madera"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="ropas">
+    <div class="stop-text">
+      <span class="number">3</span>
+      <h2>Zona de ropas aparte</h2>
+      <p>Al lado de la cocina, con ventana, lavadero y conexión lista para la lavadora.</p>
+    </div>
+    <div class="photos crop">
+      <a href="img/ropas.jpg"><img src="img/ropas.jpg" width="900" height="1600" loading="lazy" alt="Zona de ropas con ventana, toma eléctrica y punto de agua para la lavadora"></a>
+    </div>
+  </section>
+
+  <section class="stop view" id="balcon">
+    <div class="photos">
+      <a href="img/balcon.jpg"><img src="img/balcon.jpg" width="1600" height="900" loading="lazy" alt="Balcón visto desde la sala, con muro de ladrillo y la ciudad al fondo"></a>
+    </div>
+    <div class="stop-text">
+      <div>
+        <span class="number">4</span>
+        <h2>Sal al balcón</h2>
+      </div>
+      <p>El valle y las montañas quedan de frente. Es el lugar para el café de la mañana o para ver cómo se prende la ciudad en la noche.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="habitacion-2">
+    <div class="stop-text">
+      <span class="number">5</span>
+      <h2>Habitación con vista al valle</h2>
+      <p>Entra el sol y tiene clóset de puertas corredizas con entrepaños y cajón. El piso es tipo madera, igual que en las otras habitaciones.</p>
+    </div>
+    <div class="photos pair">
+      <a href="img/habitacion-2.jpg"><img src="img/habitacion-2.jpg" width="900" height="1600" loading="lazy" alt="Habitación con piso tipo madera y ventana hacia el valle"></a>
+      <a href="img/habitacion-2-closet.jpg"><img src="img/habitacion-2-closet.jpg" width="900" height="1600" loading="lazy" alt="Clóset de madera clara con puertas corredizas y entrepaños"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="habitacion-3">
+    <div class="stop-text">
+      <span class="number">6</span>
+      <h2>Otra habitación, o tu estudio</h2>
+      <p>También tiene clóset y buena luz. Sirve para los hijos, las visitas o para trabajar desde casa.</p>
+    </div>
+    <div class="photos pair">
+      <a href="img/habitacion-3.jpg"><img src="img/habitacion-3.jpg" width="900" height="1600" loading="lazy" alt="Habitación iluminada con ventana y piso tipo madera"></a>
+      <a href="img/habitacion-3-closet.jpg"><img src="img/habitacion-3-closet.jpg" width="900" height="1600" loading="lazy" alt="Clóset de la tercera habitación con entrepaños y cajón"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="bano">
+    <div class="stop-text">
+      <span class="number">7</span>
+      <h2>Baño social</h2>
+      <p>Ducha tipo lluvia con división en vidrio, espejo grande y mueble con espacio para guardar.</p>
+    </div>
+    <div class="photos crop">
+      <a href="img/bano-social.jpg"><img src="img/bano-social.jpg" width="900" height="1600" loading="lazy" alt="Baño social con ducha tipo lluvia, división en vidrio y lavamanos con mueble de madera"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="principal">
+    <div class="stop-text">
+      <span class="number">8</span>
+      <h2>La habitación principal</h2>
+      <p>Es la más amplia de las tres. Tiene ventana hacia el valle, puntos para televisor y acceso directo al vestier y al baño privado.</p>
+    </div>
+    <div class="photos pair">
+      <a href="img/principal.jpg"><img src="img/principal.jpg" width="900" height="1600" loading="lazy" alt="Habitación principal amplia con luz natural y piso tipo madera"></a>
+      <a href="img/principal-vista.jpg"><img src="img/principal-vista.jpg" width="900" height="1600" loading="lazy" alt="Ventana de la habitación principal con vista a la ciudad y las montañas"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="vestier">
+    <div class="stop-text">
+      <span class="number">9</span>
+      <h2>Vestier y baño, solo para ti</h2>
+      <p>Un vestier en L con entrepaños, cajones y barras a dos alturas, para que cada quien tenga su lado. De ahí pasas al baño privado, también con ducha tipo lluvia.</p>
+    </div>
+    <div class="photos pair">
+      <a href="img/vestier.jpg"><img src="img/vestier.jpg" width="900" height="1600" loading="lazy" alt="Vestier en L con cajones, entrepaños y barras para colgar"></a>
+      <a href="img/bano-principal.jpg"><img src="img/bano-principal.jpg" width="900" height="1600" loading="lazy" alt="Baño privado con ducha tipo lluvia y división en vidrio"></a>
+      <a class="wide" href="img/vestier-repisas.jpg"><img src="img/vestier-repisas.jpg" width="900" height="1600" loading="lazy" style="aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 45%" alt="Entrepaños y cajones del vestier en madera clara"></a>
+    </div>
+  </section>
+
+  <section class="stop" id="unidad">
+    <div class="stop-text">
+      <span class="number">10</span>
+      <h2>Fuera del apartamento</h2>
+      <p>Lo que también viene con vivir en Asaí Etapa 2.</p>
+    </div>
+    <ul class="list">
+      <li><strong>Parqueadero privado</strong> Tu carro siempre tiene puesto.</li>
+      <li><strong>Cuarto útil</strong> Para las maletas, la bicicleta y lo que no usas a diario.</li>
+      <li><strong>Unidad cerrada</strong> El ingreso es controlado.</li>
+      <li><strong>Portería y seguridad 24/7</strong> Hay alguien pendiente a toda hora.</li>
+    </ul>
+  </section>
+
+  <section class="stop" id="condiciones">
+    <div class="stop-text">
+      <span class="number">11</span>
+      <h2>Condiciones del arriendo</h2>
+      <p>Tratas directamente con el propietario.</p>
+    </div>
+    <dl>
+      <div><dt>Canon y administración</dt><dd>Pregúntame por WhatsApp</dd></div>
+      <div><dt>Área</dt><dd>68,4 m² (61,11 m² de área privada)</dd></div>
+      <div><dt>Disponibilidad</dt><dd>Inmediata</dd></div>
+      <div><dt>Tipo de contrato</dt><dd>Largo plazo, sin muebles</dd></div>
+      <div><dt>Ubicación</dt><dd>Sector Suramérica, Itagüí. La dirección se comparte al agendar.</dd></div>
+      <div><dt>Estrato</dt><dd>4</dd></div>
+    </dl>
+  </section>
+
+  <div class="floating">
+    <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1l%20es%20el%20canon%20y%20cu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+  </div>
+</main>
+
+<footer class="closing">
+  <h2>¿Lo quieres ver en persona?</h2>
+  <p>Escríbeme por WhatsApp: te cuento el canon y cuadramos el día de la visita.</p>
+  <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1l%20es%20el%20canon%20y%20cu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+</footer>
+
+<dialog aria-label="Foto ampliada">
+  <img alt="">
+  <button type="button">Cerrar</button>
+</dialog>
+
+<script>
+const dialog = document.querySelector('dialog');
+const enlarged = dialog.querySelector('img');
+document.querySelectorAll('.photos a').forEach(link => link.addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+  event.preventDefault();
+  enlarged.src = link.href;
+  enlarged.alt = link.firstElementChild.alt;
+  dialog.showModal();
+}));
+dialog.addEventListener('click', () => dialog.close());
+
+const tour = document.querySelector('.tour');
+const observer = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
+  const link = tour.querySelector(`a[href="#${target.id}"]`);
+  if (isIntersecting) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+  if (isIntersecting) tour.scrollTo({ left: link.offsetLeft - (tour.clientWidth - link.offsetWidth) / 2 });
+}), { rootMargin: '-45% 0px -54% 0px' });
+document.querySelectorAll('.stop').forEach(stop => observer.observe(stop));
+</script>
+</body>
+</html>

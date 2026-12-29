@@ -1,0 +1,37 @@
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fill in the WhatsApp number
+        env:
+          WHATSAPP: ${{ secrets.WHATSAPP }}
+        run: |
+          number=$(printf '%s' "$WHATSAPP" | tr -cd '0-9')
+          if ! printf '%s' "$number" | grep -qE '^57[0-9]{10}$'; then
+            echo "::error::The WHATSAPP secret is missing or is not 57 followed by 10 digits."
+            exit 1
+          fi
+          sed -i "s/__WHATSAPP__/$number/g" site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

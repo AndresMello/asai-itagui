@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- __WHATSAPP__ is filled in at deploy time from the WHATSAPP repository secret. -->
-<title>Apartamento en arriendo en Itagüí · Asaí Etapa 2</title>
-<meta name="description" content="Apartamento nuevo de 68,4 m² en arriendo en Suramérica, Itagüí: 3 habitaciones, 2 baños, balcón con vista, vestier, cuarto útil y parqueadero privado. $3.200.000 al mes con administración incluida.">
+<title>Apartamento en arriendo en Itagüí, Suramérica · Asaí Etapa 2</title>
+<meta name="description" content="Apartamento nuevo de 68,4 m² en arriendo en Itagüí, Suramérica: 3 habitaciones, 2 baños, balcón con vista, vestier, cuarto útil y parqueadero privado. $3.200.000 al mes con administración incluida.">
 <meta name="theme-color" content="#b5d8fb">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://andresmello.github.io/asai-itagui/">
 <meta property="og:locale" content="es_CO">
-<meta property="og:title" content="Apartamento en arriendo en Itagüí · Asaí Etapa 2">
-<meta property="og:description" content="$3.200.000 al mes con administración incluida. 68,4 m², 3 habitaciones, 2 baños, balcón con vista y parqueadero privado.">
+<meta property="og:title" content="Apartamento en arriendo en Itagüí, Suramérica · Asaí Etapa 2">
+<meta property="og:description" content="$3.200.000 al mes con administración incluida. 68,4 m², 3 habitaciones, 2 baños, balcón con vista, parqueadero privado y cuarto útil.">
 <meta property="og:image" content="https://andresmello.github.io/asai-itagui/img/compartir.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="675">
@@ -174,6 +174,8 @@ dialog button:focus-visible { outline-color: var(--sky); }
 }
 /* Phones held sideways */
 @media (max-height: 30rem) and (orientation: landscape) {
+  .facts { gap: .35rem; }
+  .facts li { padding: .25rem .7rem; font-size: .9rem; }
   .cover { gap: 3rem; }
   .cover-title { padding-top: 1.5rem; }
   .cover h1 { font-size: 7.4vw; }
@@ -205,8 +207,8 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <img src="img/portada.jpg" width="2000" height="1592" fetchpriority="high" alt="Vista desde el balcón: el valle, los edificios y las montañas bajo un cielo despejado">
   </picture>
   <div class="cover-title">
-    <p>Apartamento en arriendo<br>Asaí Etapa 2, Itagüí</p>
-    <h1>Despierta con&nbsp;esta&nbsp;vista</h1>
+    <p>Apartamento en arriendo<br>Asaí Etapa 2 · Itagüí, Suramérica</p>
+    <h1>Amanece con&nbsp;esta&nbsp;vista</h1>
   </div>
   <div class="sheet">
     <ul class="facts">
@@ -215,9 +217,10 @@ dialog button:focus-visible { outline-color: var(--sky); }
       <li>3 habitaciones</li>
       <li>2 baños</li>
       <li>Parqueadero</li>
+      <li>Cuarto útil</li>
     </ul>
     <div class="actions">
-      <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+      <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20buenas.%20Vi%20el%20apartamento%20de%20Asa%C3%AD%20Etapa%202%20y%20me%20gustar%C3%ADa%20ir%20a%20conocerlo.%20%C2%BFCu%C3%A1ndo%20se%20puede%3F">Escríbeme por WhatsApp</a>
       <a class="button quiet" href="#plano">Hacer el recorrido</a>
     </div>
   </div>
@@ -244,7 +247,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
   <section class="stop" id="plano">
     <div class="stop-text">
       <h2>Así está distribuido</h2>
-      <p>Toca un espacio para ir directo a él, o sigue bajando y te lo muestro en orden.</p>
+      <p>Toca el espacio que quieras ver, o sigue bajando y te lo muestro todo en orden.</p>
     </div>
     <div class="plan">
       <!-- The list below carries the same links and sizes as text -->
@@ -288,8 +291,8 @@ dialog button:focus-visible { outline-color: var(--sky); }
   <section class="stop" id="sala">
     <div class="stop-text">
       <span class="number">1</span>
-      <h2>Pasa, esta es la sala</h2>
-      <p>Al entrar encuentras la sala-comedor y la cocina en un mismo espacio abierto. Al fondo, la puerta corrediza da al balcón y deja entrar la luz.</p>
+      <h2>Sigue, estás en tu casa</h2>
+      <p>Apenas entras están la sala-comedor y la cocina, en un solo espacio abierto. Al fondo, la puerta corrediza da al balcón y por ahí entra la luz.</p>
     </div>
     <div class="photos">
       <a class="full wide" href="img/sala.jpg"><img src="img/sala.jpg" width="1600" height="900" loading="lazy" alt="Sala-comedor de paredes blancas abierta hacia la cocina con isla"></a>
@@ -300,7 +303,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">2</span>
       <h2>Cocina con isla</h2>
-      <p>La isla queda de frente a la sala, así que cocinas sin perderte la conversación. Tiene cubierta a gas de cuatro puestos, horno, cajones, un mesón amplio y espacio para la nevera junto al lavaplatos.</p>
+      <p>La isla da a la sala, así que cocinas sin perderte la charla. Tiene cubierta a gas de cuatro puestos, horno, cajones, buen mesón y espacio para la nevera al lado del lavaplatos.</p>
     </div>
     <div class="photos kitchen">
       <a href="img/cocina-horno.jpg"><img src="img/cocina-horno.jpg" width="1600" height="1142" loading="lazy" alt="Isla de la cocina con cubierta a gas, horno y cajones; al fondo, el balcón"></a>
@@ -312,7 +315,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">3</span>
       <h2>Zona de ropas aparte</h2>
-      <p>Al lado de la cocina, con ventana, lavadero y conexión lista para la lavadora.</p>
+      <p>Al ladito de la cocina, con ventana, lavadero y la conexión lista para la lavadora.</p>
     </div>
     <div class="photos">
       <a href="img/ropas.jpg"><img src="img/ropas.jpg" width="900" height="1600" loading="lazy" alt="Zona de ropas con ventana, toma eléctrica y punto de agua para la lavadora"></a>
@@ -323,8 +326,8 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <a href="img/balcon.jpg"><img src="img/balcon.jpg" width="1600" height="900" loading="lazy" alt="Balcón visto desde la sala, con muro de ladrillo y la ciudad al fondo"></a>
     <div class="stop-text">
       <span class="number">4</span>
-      <h2>Sal al balcón</h2>
-      <p>El valle y las montañas quedan de frente. Es el lugar para el café de la mañana o para ver cómo se prende la ciudad en la noche.</p>
+      <h2>El mejor puesto de la casa</h2>
+      <p>El valle y las montañas quedan de frente. Es perfecto para tomarse el tinto en la mañana o ver las luces de la ciudad en la noche.</p>
     </div>
   </section>
 
@@ -333,7 +336,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">5</span>
       <h2>Habitación con vista al valle</h2>
-      <p>Entra el sol y tiene clóset de puertas corredizas con entrepaños y cajón. El piso es tipo madera, igual que en las otras habitaciones.</p>
+      <p>Le entra el sol y tiene clóset de puertas corredizas, con entrepaños y cajón. El piso es tipo madera, igual que en las otras habitaciones.</p>
     </div>
     <div class="photos">
       <a href="img/habitacion-2.jpg"><img src="img/habitacion-2.jpg" width="900" height="1600" loading="lazy" alt="Habitación con piso tipo madera y ventana hacia el valle"></a>
@@ -345,7 +348,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">6</span>
       <h2>Otra habitación, o tu estudio</h2>
-      <p>También tiene clóset y buena luz. Sirve para los hijos, las visitas o para trabajar desde casa.</p>
+      <p>También tiene clóset y buena luz. Sirve para los niños, para cuando llega visita o para trabajar desde la casa.</p>
     </div>
     <div class="photos">
       <a href="img/habitacion-3.jpg"><img src="img/habitacion-3.jpg" width="900" height="1600" loading="lazy" alt="Habitación iluminada con ventana y piso tipo madera"></a>
@@ -358,7 +361,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">7</span>
       <h2>Baño social</h2>
-      <p>Ducha tipo lluvia con división en vidrio, espejo grande y mueble con espacio para guardar.</p>
+      <p>Ducha tipo lluvia con división en vidrio, espejo grande y mueble para guardar tus cosas.</p>
     </div>
     <div class="photos">
       <a href="img/bano-social.jpg"><img src="img/bano-social.jpg" width="900" height="1600" loading="lazy" alt="Baño social con ducha tipo lluvia, división en vidrio y lavamanos con mueble de madera"></a>
@@ -369,7 +372,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">8</span>
       <h2>La habitación principal</h2>
-      <p>Es la más amplia de las tres. Tiene ventana hacia el valle, puntos para televisor y acceso directo al vestier y al baño privado.</p>
+      <p>Es la más grande de las tres. Tiene ventana hacia el valle, puntos para el televisor y entrada directa al vestier y al baño privado.</p>
     </div>
     <div class="photos">
       <a href="img/principal.jpg"><img src="img/principal.jpg" width="900" height="1600" loading="lazy" alt="Habitación principal amplia con luz natural y piso tipo madera"></a>
@@ -380,8 +383,8 @@ dialog button:focus-visible { outline-color: var(--sky); }
   <section class="stop" id="vestier">
     <div class="stop-text">
       <span class="number">9</span>
-      <h2>Vestier y baño, solo para ti</h2>
-      <p>Un vestier en L con entrepaños, cajones y barras a dos alturas, para que cada quien tenga su lado. De ahí pasas al baño privado, también con ducha tipo lluvia.</p>
+      <h2>Se acabó la pelea por el clóset</h2>
+      <p>Un vestier en L con entrepaños, cajones y barras a dos alturas, para que cada quien tenga su lado. De ahí pasas al baño privado, que también tiene ducha tipo lluvia.</p>
     </div>
     <div class="photos">
       <a href="img/vestier.jpg"><img src="img/vestier.jpg" width="900" height="1600" loading="lazy" alt="Vestier en L con cajones, entrepaños y barras para colgar"></a>
@@ -393,13 +396,13 @@ dialog button:focus-visible { outline-color: var(--sky); }
   <section class="stop" id="unidad">
     <div class="stop-text">
       <span class="number">10</span>
-      <h2>Fuera del apartamento</h2>
-      <p>Lo que también viene con vivir en Asaí Etapa 2.</p>
+      <h2>Y en la unidad</h2>
+      <p>Esto también lo tienes en Asaí Etapa 2.</p>
     </div>
     <ul class="tiles">
-      <li class="half dark"><strong>Portería y seguridad 24/7</strong> <span>Hay alguien pendiente a toda hora.</span></li>
-      <li class="half accent"><strong>Parqueadero privado</strong> <span>Tu carro siempre tiene puesto.</span></li>
-      <li class="half"><strong>Cuarto útil</strong> <span>Para las maletas, la bicicleta y lo que no usas a diario.</span></li>
+      <li class="half dark"><strong>Portería y seguridad 24/7</strong> <span>Siempre hay alguien pendiente, de día y de noche.</span></li>
+      <li class="half accent"><strong>Parqueadero privado</strong> <span>Llegas y parqueas, sin dar vueltas.</span></li>
+      <li class="half"><strong>Cuarto útil</strong> <span>Para las maletas, la bici y los chécheres.</span></li>
       <li class="half"><strong>Unidad cerrada</strong> <span>El ingreso es controlado.</span></li>
     </ul>
   </section>
@@ -408,7 +411,7 @@ dialog button:focus-visible { outline-color: var(--sky); }
     <div class="stop-text">
       <span class="number">11</span>
       <h2>Condiciones del arriendo</h2>
-      <p>Tratas directamente con el propietario.</p>
+      <p>Arriendas directo con el propietario, sin inmobiliaria.</p>
     </div>
     <dl class="tiles">
       <div class="accent"><dt>Canon mensual, con administración incluida</dt><dd>$3.200.000</dd></div>
@@ -416,25 +419,25 @@ dialog button:focus-visible { outline-color: var(--sky); }
       <div class="small"><dt>Estrato</dt><dd>4</dd></div>
       <div><dt>Área, con 61,11 m² privados</dt><dd>68,4 m²</dd></div>
       <div><dt>Tipo de contrato</dt><dd>Largo plazo, sin muebles</dd></div>
-      <div><dt>Ubicación (la dirección, al agendar)</dt><dd>Suramérica, Itagüí</dd></div>
+      <div><dt>Ubicación (la dirección, al cuadrar la visita)</dt><dd>Itagüí, Suramérica</dd></div>
     </dl>
-    <h3>Se arrienda con póliza de Sura</h3>
+    <h3>Con póliza de Sura, y la pago yo</h3>
     <ul class="tiles">
-      <li><strong>Primero, el estudio</strong> <span>Antes de firmar el contrato, Sura revisa tu capacidad de pago.</span></li>
-      <li><strong>Quizá sin codeudor</strong> <span>Si Sura te aprueba por su plan digital, no lo necesitas. Si no, puedes seguir por oficina, donde te lo pueden pedir.</span></li>
-      <li><strong>Ten a la mano</strong> <span>Tu cédula y soportes de ingresos: certificado laboral y recibos de nómina, o extractos bancarios y RUT si eres independiente. Sura te confirma la lista.</span></li>
+      <li><strong>Primero, el estudio</strong> <span>Antes de firmar, Sura revisa tu capacidad de pago.</span></li>
+      <li><strong>De pronto, sin codeudor</strong> <span>Si Sura te aprueba por el plan digital, no lo necesitas. Si no, sigues el proceso por oficina y allá te lo pueden pedir.</span></li>
+      <li><strong>Ve alistando</strong> <span>La cédula y los soportes de ingresos: carta laboral y desprendibles de nómina, o extractos bancarios y RUT si eres independiente. Sura te confirma la lista.</span></li>
     </ul>
   </section>
 
   <div class="floating">
-    <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+    <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20buenas.%20Vi%20el%20apartamento%20de%20Asa%C3%AD%20Etapa%202%20y%20me%20gustar%C3%ADa%20ir%20a%20conocerlo.%20%C2%BFCu%C3%A1ndo%20se%20puede%3F">Escríbeme por WhatsApp</a>
   </div>
 </main>
 
 <footer class="closing">
-  <h2>¿Lo quieres ver en persona?</h2>
-  <p>Escríbeme por WhatsApp: cuadramos el día de la visita y te cuento cómo es el estudio de Sura.</p>
-  <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20vi%20el%20apartamento%20en%20Asa%C3%AD%20Etapa%202.%20%C2%BFCu%C3%A1ndo%20puedo%20visitarlo%3F">Preguntar por WhatsApp</a>
+  <h2>¿Te gustó?<br>Ven a conocerlo</h2>
+  <p>Escríbeme por WhatsApp, cuadramos la visita y de una te cuento cómo es el estudio de Sura.</p>
+  <a class="button" href="https://wa.me/__WHATSAPP__?text=Hola%2C%20buenas.%20Vi%20el%20apartamento%20de%20Asa%C3%AD%20Etapa%202%20y%20me%20gustar%C3%ADa%20ir%20a%20conocerlo.%20%C2%BFCu%C3%A1ndo%20se%20puede%3F">Escríbeme por WhatsApp</a>
 </footer>
 
 <dialog aria-label="Foto ampliada">
